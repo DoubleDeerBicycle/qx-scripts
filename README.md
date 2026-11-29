@@ -1,2 +1,2 @@
-# qx-script
+# qx-scripts
 qx script repository
